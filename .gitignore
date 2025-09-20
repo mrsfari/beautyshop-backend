@@ -1,0 +1,12 @@
+# node modules
+node_modules/
+
+# فایل‌های محیط (حساس)
+.env
+
+# log ها
+logs/
+*.log
+
+# پوشه build اگر دارید
+dist/
